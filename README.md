@@ -16,6 +16,10 @@
 
 ---
 
+<img src="./Screenshot_for_readme.png" alt="Brahmanda Platform Screenshot" width="100%" style="border-radius: 12px;" />
+
+---
+
 </div>
 
 ## ✨ What is Brahmanda?
