@@ -1,0 +1,106 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ─── Node.js / Frontend ───────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+dist-ssr/
+.next/
+out/
+
+# Vite / Rollup cache
+.vite/
+.rollup.cache/
+
+# TypeScript incremental build
+*.tsbuildinfo
+
+# ─── Environment Variables ────────────────────────────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+
+# Keep example templates committed
+!.env.example
+!.env.sample
+
+# ─── AI Model Artifacts ───────────────────────────────────────────────────────
+# Large binary model files — uncomment to ignore (store via Git LFS or releases instead)
+# artifacts/*.joblib
+# artifacts/*.pkl
+
+# ─── Database ─────────────────────────────────────────────────────────────────
+data/db/
+mongodb-data/
+*.mongodb
+
+# ─── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# ─── Operating System ─────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+pip-log.txt
+
+# ─── Secrets & Keys ───────────────────────────────────────────────────────────
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
